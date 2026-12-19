@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лапа рядом — учебный сайт ветеринарной клиники.">
+  <title>Запись · Лапа рядом</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Лапа рядом</a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="main-nav" hidden>Меню <span class="burger__icon" aria-hidden="true"></span></button>
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="services.html">Услуги</a></li>
+          <li><a class="nav__link" href="doctors.html">Врачи</a></li>
+          <li><a class="nav__link" href="booking.html" aria-current="page">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-intro">
+      <div class="container">
+        <h1 class="page-intro__title">Запись на приём</h1>
+        <p class="page-intro__lead">Проверь форму записи, задай вопрос или посмотри учебный адрес на карте.</p>
+      </div>
+    </section>
+    <noscript><p class="container section__lead">Для проверки отправки форм включи JavaScript. Карта, каталог услуг и переходы доступны.</p></noscript>
+    <div class="container booking">
+      <div class="booking__primary">
+        <section class="form-card" id="booking" aria-labelledby="booking-title">
+          <h2 id="booking-title">Запись и обратная связь</h2>
+          <p class="form-card__lead">Для заявки выбери тему «Запись на приём». Поля со звёздочкой обязательны. Используй тестовые данные.</p>
+          <form class="form" action="booking.html#booking" method="post" data-demo="booking">
+              <div class="form__field">
+                <label for="feedback-name">Имя <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="feedback-name" name="name" type="text" required autocomplete="name">
+              </div>
+              <div class="form__field">
+                <label for="feedback-email">Email <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="feedback-email" name="email" type="email" required autocomplete="email">
+              </div>
+              <div class="form__field">
+                <label for="feedback-subject">Тема <span aria-hidden="true">*</span></label>
+                <select class="form__input" id="feedback-subject" name="subject" required>
+                  <option value="">Выбери тему</option>
+                  <option value="appointment">Запись на приём</option>
+                  <option value="services">Вопрос об услугах</option>
+                  <option value="other">Другой вопрос</option>
+                </select>
+              </div>
+              <div class="form__field" id="service-field">
+                <label for="feedback-service">Услуга <span aria-hidden="true">*</span></label>
+                <select class="form__input" id="feedback-service" name="service">
+                  <option value="">Выбери услугу</option>
+                  <option value="1">Первичный приём</option>
+                  <option value="2">Повторный приём</option>
+                  <option value="3">Вакцинация</option>
+                  <option value="4">УЗИ брюшной полости</option>
+                  <option value="5">Рентгенография</option>
+                  <option value="6">Общий анализ крови</option>
+                  <option value="7">Консультация хирурга</option>
+                  <option value="8">Стерилизация кошки</option>
+                  <option value="9">Перевязка</option>
+                </select>
+              </div>
+              <div class="form__field" id="doctor-field">
+                <label for="feedback-doctor">Врач</label>
+                <select class="form__input" id="feedback-doctor" name="doctor">
+                  <option value="">Без предпочтений</option>
+                  <option value="1">Анна Соколова</option>
+                  <option value="2">Михаил Орлов</option>
+                  <option value="3">Елена Власова</option>
+                </select>
+              </div>
+              <div class="form__field">
+                <label for="feedback-message">Сообщение <span aria-hidden="true">*</span></label>
+                <textarea class="form__input" id="feedback-message" name="message" required rows="5"></textarea>
+              </div>
+              <div class="form__check">
+                <input id="feedback-privacy" name="privacy" type="checkbox" required>
+                <label for="feedback-privacy">Даю согласие на обработку данных для ответа на обращение <span aria-hidden="true">*</span></label>
+              </div>
+            <button class="button button_primary" type="submit">Проверить заявку</button>
+            <p class="form__status" role="status"></p>
+          </form>
+        </section>
+        <section class="venue" aria-labelledby="venue-title">
+          <h2 id="venue-title">Контакты</h2>
+          <address class="venue__address">Москва, улица Крымский Вал, 9 (ориентир)</address>
+          <p class="venue__note">Ориентир на карте — главный вход в Парк Горького. Клиника вымышлена.</p>
+          <iframe class="venue__map" title="Карта с учебным ориентиром на Крымском Валу в Москве" src="https://www.openstreetmap.org/export/embed.html?bbox=37.595%2C55.727%2C37.611%2C55.735&amp;layer=mapnik&amp;marker=55.7311%2C37.6031" loading="lazy" referrerpolicy="no-referrer"></iframe>
+          <a class="text-link" href="https://www.openstreetmap.org/?mlat=55.7311&amp;mlon=37.6031#map=17/55.7311/37.6031" target="_blank" rel="noopener noreferrer">Открыть карту в новой вкладке</a>
+        </section>
+      </div>
+      <section class="accounts" aria-labelledby="accounts-title">
+        <h2 id="accounts-title">Личный кабинет</h2>
+        <p class="section__lead">Учебные формы проверяют поля в браузере. Данные остаются в браузере на время заполнения. Используй вымышленные имя, email и пароль.</p>
+        <div class="accounts__grid">
+        <section class="form-card" id="registration" aria-labelledby="registration-title">
+          <h3 id="registration-title">Регистрация</h3>
+          <p class="form-card__lead">Имя от 3 символов, пароль от 8 символов. Поля со звёздочкой обязательны.</p>
+          <form class="form" action="booking.html#registration" method="post" data-demo="registration">
+              <div class="form__field">
+                <label for="reg-username">Имя пользователя <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="reg-username" name="username" type="text" required minlength="3" autocomplete="username">
+              </div>
+              <div class="form__field">
+                <label for="reg-email">Email <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="reg-email" name="email" type="email" required autocomplete="email">
+              </div>
+              <div class="form__field">
+                <label for="reg-password">Пароль <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="reg-password" name="password" type="password" required minlength="8" autocomplete="new-password">
+              </div>
+              <div class="form__field">
+                <label for="reg-password_confirm">Повтори пароль <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="reg-password_confirm" name="password_confirm" type="password" required autocomplete="new-password" aria-describedby="password-error">
+              </div>
+              <p class="form__error" id="password-error" aria-live="polite"></p>
+              <div class="form__check">
+                <input id="reg-terms" name="terms" type="checkbox" required>
+                <label for="reg-terms">Я принимаю условия демонстрационного режима <span aria-hidden="true">*</span></label>
+              </div>
+            <button class="button button_primary" type="submit">Проверить регистрацию</button>
+            <p class="form__status" role="status"></p>
+          </form>
+        </section>
+        <section class="form-card" id="login" aria-labelledby="login-title">
+          <h3 id="login-title">Вход</h3>
+          <p class="form-card__lead">Введи тестовый email и пароль. Поля со звёздочкой обязательны.</p>
+          <form class="form" action="booking.html#login" method="post" data-demo="login">
+              <div class="form__field">
+                <label for="login-email">Email <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="login-email" name="email" type="email" required autocomplete="username">
+              </div>
+              <div class="form__field">
+                <label for="login-password">Пароль <span aria-hidden="true">*</span></label>
+                <input class="form__input" id="login-password" name="password" type="password" required autocomplete="current-password">
+              </div>
+              <div class="form__check">
+                <input id="login-remember" name="remember" type="checkbox">
+                <label for="login-remember">Запомнить меня</label>
+              </div>
+            <button class="button button_primary" type="submit">Проверить вход</button>
+            <p class="form__status" role="status"></p>
+          </form>
+        </section>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Лапа рядом</a>
+        <p class="footer__note">Учебный проект · Вариант 20</p>
+      </div>
+      <nav aria-label="Навигация в подвале">
+        <ul class="footer__links">
+          <li><a class="footer__link" href="index.html">Главная</a></li>
+          <li><a class="footer__link" href="services.html">Услуги</a></li>
+          <li><a class="footer__link" href="doctors.html">Врачи</a></li>
+          <li><a class="footer__link" href="booking.html" aria-current="page">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

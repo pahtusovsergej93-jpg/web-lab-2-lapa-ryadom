@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лапа рядом — учебный сайт ветеринарной клиники.">
+  <title>Врачи · Лапа рядом</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Лапа рядом</a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="main-nav" hidden>Меню <span class="burger__icon" aria-hidden="true"></span></button>
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="services.html">Услуги</a></li>
+          <li><a class="nav__link" href="doctors.html" aria-current="page">Врачи</a></li>
+          <li><a class="nav__link" href="booking.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-intro">
+      <div class="container">
+        <h1 class="page-intro__title">Врачи</h1>
+        <p class="page-intro__lead">Выбери специалиста по направлению и перейди к форме записи.</p>
+      </div>
+    </section>
+    <div class="container section">
+      <div class="card-grid">
+        <article class="doctor" id="doctor-1">
+          <img class="doctor__image" src="assets/doctor-1.jpg" alt="Портрет врача Анна Соколова" width="420" height="420" loading="lazy">
+          <div class="doctor__body">
+            <p class="doctor__specialty">Ветеринарный терапевт</p>
+            <h2 class="doctor__name">Анна Соколова</h2>
+            <p>Первичные и повторные приёмы, плановые осмотры и вакцинация.</p>
+            <a class="text-link doctor__booking" href="booking.html?service=1&amp;doctor=1#booking">Записаться к врачу</a>
+          </div>
+        </article>
+        <article class="doctor" id="doctor-2">
+          <img class="doctor__image" src="assets/doctor-2.jpg" alt="Портрет врача Михаил Орлов" width="420" height="420" loading="lazy">
+          <div class="doctor__body">
+            <p class="doctor__specialty">Ветеринарный хирург</p>
+            <h2 class="doctor__name">Михаил Орлов</h2>
+            <p>Хирургические консультации и контрольные визиты после процедур.</p>
+            <a class="text-link doctor__booking" href="booking.html?service=7&amp;doctor=2#booking">Записаться к врачу</a>
+          </div>
+        </article>
+        <article class="doctor" id="doctor-3">
+          <img class="doctor__image" src="assets/doctor-3.jpg" alt="Портрет врача Елена Власова" width="420" height="420" loading="lazy">
+          <div class="doctor__body">
+            <p class="doctor__specialty">Врач визуальной диагностики</p>
+            <h2 class="doctor__name">Елена Власова</h2>
+            <p>Ультразвуковые исследования и описание диагностических снимков.</p>
+            <a class="text-link doctor__booking" href="booking.html?service=4&amp;doctor=3#booking">Записаться к врачу</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Лапа рядом</a>
+        <p class="footer__note">Учебный проект · Вариант 20</p>
+      </div>
+      <nav aria-label="Навигация в подвале">
+        <ul class="footer__links">
+          <li><a class="footer__link" href="index.html">Главная</a></li>
+          <li><a class="footer__link" href="services.html">Услуги</a></li>
+          <li><a class="footer__link" href="doctors.html" aria-current="page">Врачи</a></li>
+          <li><a class="footer__link" href="booking.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>

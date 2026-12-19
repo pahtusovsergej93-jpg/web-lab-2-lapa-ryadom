@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Лапа рядом — учебный сайт ветеринарной клиники.">
+  <title>Услуги · Лапа рядом</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Лапа рядом</a>
+      <button class="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="main-nav" hidden>Меню <span class="burger__icon" aria-hidden="true"></span></button>
+      <nav class="nav" id="main-nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Главная</a></li>
+          <li><a class="nav__link" href="services.html" aria-current="page">Услуги</a></li>
+          <li><a class="nav__link" href="doctors.html">Врачи</a></li>
+          <li><a class="nav__link" href="booking.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-intro">
+      <div class="container">
+        <h1 class="page-intro__title">Услуги</h1>
+        <p class="page-intro__lead">Выбери направление, сравни стоимость и перейди к записи на приём.</p>
+      </div>
+    </section>
+    <div class="container catalog">
+      <div class="filter" role="group" aria-label="Фильтр услуг" hidden>
+        <button class="button button_filter" type="button" data-filter="all" aria-pressed="true">Все услуги</button>
+        <button class="button button_filter" type="button" data-filter="consultation" aria-pressed="false">Приём и профилактика</button>
+        <button class="button button_filter" type="button" data-filter="diagnostics" aria-pressed="false">Диагностика</button>
+        <button class="button button_filter" type="button" data-filter="procedures" aria-pressed="false">Хирургия и процедуры</button>
+      </div>
+      <p class="visually-hidden" role="status" id="filter-status"></p>
+      <section class="catalog__group" id="consultation" data-category="consultation" aria-labelledby="consultation-heading">
+        <h2 id="consultation-heading">Приём и профилактика</h2>
+        <p class="section__lead">Плановые визиты и консультации ветеринара</p>
+        <div class="card-grid">
+          <article class="service-card">
+            <h3 class="service-card__title">Первичный приём</h3>
+            <p class="service-card__description">Осмотр питомца и обсуждение истории здоровья.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">1 800 ₽</span>
+              <a class="button button_small" href="booking.html?service=1#booking" aria-label="Записаться: Первичный приём">Записаться</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Повторный приём</h3>
+            <p class="service-card__description">Контрольный осмотр и обсуждение результатов предыдущего визита.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">1 300 ₽</span>
+              <a class="button button_small" href="booking.html?service=2#booking" aria-label="Записаться: Повторный приём">Записаться</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Вакцинация</h3>
+            <p class="service-card__description">Предварительный осмотр и плановая вакцинация кошек и собак.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">2 500 ₽</span>
+              <a class="button button_small" href="booking.html?service=3#booking" aria-label="Записаться: Вакцинация">Записаться</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="catalog__group" id="diagnostics" data-category="diagnostics" aria-labelledby="diagnostics-heading">
+        <h2 id="diagnostics-heading">Диагностика</h2>
+        <p class="section__lead">Исследования и разбор результатов</p>
+        <div class="card-grid">
+          <article class="service-card">
+            <h3 class="service-card__title">УЗИ брюшной полости</h3>
+            <p class="service-card__description">Ультразвуковое исследование с письменным заключением.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">3 200 ₽</span>
+              <a class="button button_small" href="booking.html?service=4#booking" aria-label="Записаться: УЗИ брюшной полости">Записаться</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Рентгенография</h3>
+            <p class="service-card__description">Получение снимков по направлению ветеринарного врача.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">2 700 ₽</span>
+              <a class="button button_small" href="booking.html?service=5#booking" aria-label="Записаться: Рентгенография">Записаться</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Общий анализ крови</h3>
+            <p class="service-card__description">Лабораторное исследование показателей крови.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">1 500 ₽</span>
+              <a class="button button_small" href="booking.html?service=6#booking" aria-label="Записаться: Общий анализ крови">Записаться</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="catalog__group" id="procedures" data-category="procedures" aria-labelledby="procedures-heading">
+        <h2 id="procedures-heading">Хирургия и процедуры</h2>
+        <p class="section__lead">Консультации, вмешательства и контрольные визиты</p>
+        <div class="card-grid">
+          <article class="service-card">
+            <h3 class="service-card__title">Консультация хирурга</h3>
+            <p class="service-card__description">Осмотр и обсуждение возможных вариантов вмешательства.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">2 200 ₽</span>
+              <a class="button button_small" href="booking.html?service=7#booking" aria-label="Записаться: Консультация хирурга">Записаться</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Стерилизация кошки</h3>
+            <p class="service-card__description">Плановая процедура по предварительной записи.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">8 900 ₽</span>
+              <a class="button button_small" href="booking.html?service=8#booking" aria-label="Записаться: Стерилизация кошки">Записаться</a>
+            </div>
+          </article>
+          <article class="service-card">
+            <h3 class="service-card__title">Перевязка</h3>
+            <p class="service-card__description">Перевязка и контроль состояния после процедуры.</p>
+            <div class="service-card__links">
+              <span class="service-card__price">1 100 ₽</span>
+              <a class="button button_small" href="booking.html?service=9#booking" aria-label="Записаться: Перевязка">Записаться</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="schedule" aria-labelledby="price-title">
+        <h2 id="price-title">Прайс-лист</h2>
+        <div class="schedule__scroll">
+          <table class="schedule__table">
+            <caption>Стоимость услуг в учебном примере</caption>
+            <thead><tr><th scope="col">Услуга</th><th scope="col">Стоимость</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Первичный приём</th><td>1 800 ₽</td></tr>
+              <tr><th scope="row">Повторный приём</th><td>1 300 ₽</td></tr>
+              <tr><th scope="row">Вакцинация</th><td>2 500 ₽</td></tr>
+              <tr><th scope="row">УЗИ брюшной полости</th><td>3 200 ₽</td></tr>
+              <tr><th scope="row">Рентгенография</th><td>2 700 ₽</td></tr>
+              <tr><th scope="row">Общий анализ крови</th><td>1 500 ₽</td></tr>
+              <tr><th scope="row">Консультация хирурга</th><td>2 200 ₽</td></tr>
+              <tr><th scope="row">Стерилизация кошки</th><td>8 900 ₽</td></tr>
+              <tr><th scope="row">Перевязка</th><td>1 100 ₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span>Лапа рядом</a>
+        <p class="footer__note">Учебный проект · Вариант 20</p>
+      </div>
+      <nav aria-label="Навигация в подвале">
+        <ul class="footer__links">
+          <li><a class="footer__link" href="index.html">Главная</a></li>
+          <li><a class="footer__link" href="services.html" aria-current="page">Услуги</a></li>
+          <li><a class="footer__link" href="doctors.html">Врачи</a></li>
+          <li><a class="footer__link" href="booking.html">Запись</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
